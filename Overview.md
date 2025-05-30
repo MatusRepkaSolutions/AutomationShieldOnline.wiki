@@ -44,25 +44,3 @@ This live version includes full functionality along with complete tutorials, mul
 ## 🧠 Educational Impact
 
 This system is intended to support interactive learning in automation and control engineering. It can be used in both university and secondary school environments to help students learn the fundamentals of control theory through hands-on experiments—without requiring deep programming knowledge.
-
-## 📎 Related Projects
-
-- [AutomationShield Wiki](https://github.com/gergelytakacs/AutomationShield/wiki) – official documentation and background
-- [AutomationShield GitHub](https://github.com/gergelytakacs/AutomationShield) – main codebase and hardware library
-
-## 📄 Thesis Info
-
-**Title:** Modular System for Controlling AutomationShield Devices via a Web Interface  
-**Author:** Matúš Repka  
-**Institution:** Slovak University of Technology in Bratislava  
-**Year:** 2025
-📄 [Download full thesis (PDF, Slovak)](https://raw.githubusercontent.com/MatusRepkaSolutions/AutomationShieldOnline/main/Publications/Slovak/AutomationShieldOnline.pdf)
-
-
-## 🛠 Technologies Used
-
-- Arduino UNO R4 WiFi
-- C++ (Arduino)
-- PHP (backend)
-- MySQL (database)
-- JavaScript, HTML/CSS (frontend)
