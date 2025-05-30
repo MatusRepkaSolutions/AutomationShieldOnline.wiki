@@ -6,3 +6,4 @@
 - [AutomationShield MagnetoShield GitHub](https://github.com/gergelytakacs/AutomationShield/wiki/MagnetoShield) – MagnetoShield Documentation
 - [AutomationShield FloatShield GitHub](https://github.com/gergelytakacs/AutomationShield/wiki/FloatShield) – FloatShield Documentation
 - [AutomationShield FurutaShield GitHub](https://github.com/Keterez/FurutaShield) – FurutaShield Documentation
+
